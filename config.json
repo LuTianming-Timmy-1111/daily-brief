@@ -1,0 +1,34 @@
+{
+  "github_trending": {
+    "enabled": true,
+    "languages": ["", "python"],
+    "limit": 8
+  },
+  "hackernews": {
+    "enabled": true,
+    "limit": 10,
+    "min_points": 100
+  },
+  "v2ex": {
+    "enabled": true,
+    "limit": 6
+  },
+  "rss": [
+    {"section": "新闻", "name": "BBC 中文", "url": "https://feeds.bbci.co.uk/zhongwen/simp/rss.xml", "limit": 6},
+    {"section": "新闻", "name": "BBC World", "url": "https://feeds.bbci.co.uk/news/world/rss.xml", "limit": 4},
+    {"section": "金融", "name": "FT中文网", "url": "https://www.ftchinese.com/rss/news", "limit": 5},
+    {"section": "金融", "name": "CNBC Finance", "url": "https://www.cnbc.com/id/10000664/device/rss/rss.html", "limit": 5},
+    {"section": "中文技术", "name": "少数派", "url": "https://sspai.com/feed", "limit": 4}
+  ],
+  "watch_repos": [
+    "OWNER/REPO"
+  ],
+  "section_order": ["新闻", "金融", "GitHub Trending", "Hacker News", "中文技术", "关注的仓库"],
+  "dedup_days": 7,
+  "llm": {
+    "enabled": true,
+    "base_url": "https://api.deepseek.com",
+    "model": "deepseek-chat",
+    "highlights": 5
+  }
+}
